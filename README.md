@@ -1,2 +1,60 @@
-# Hodgkin-Huxley-Neuron-Simulator
-Build a computational model to simulate the behavior of a single neuron using the Hodgkin-Huxley equations. Visualize action potentials and explore parameter effects (e.g., ion channel conductance).🚀
+### Hodgkin-Huxley Neuron Simulator
+
+This project implements a Hodgkin-Huxley neuron model to simulate action potentials and explore the effects of parameters like ion channel conductances and external current. The simulator is built using Python with the Brian2 library and includes an interactive Jupyter notebook for real-time parameter adjustment and visualization.
+
+## Directory Structure
+
+* `src/`: Core Python modules for the Hodgkin-Huxley model, simulation, and visualization.
+* `notebooks/`: Jupyter notebook for interactive simulation.
+* `requirements.txt`: Lists dependencies.
+* `README.md`: This file.
+
+## Setup
+
+1. Clone the repository:
+
+        ```
+        git clone <repository-url>
+        cd hh_neuron_simulator
+        ```
+
+
+2. Create a virtual environment and install dependencies:
+
+
+        ```bash 
+
+        python -m venv venv
+        source venv/bin/activate  # On Windows: venv\Scripts\activate
+        pip install -r requirements.txt
+        ```
+
+
+3 Launch Jupyter notebook:
+
+    ```
+    jupyter notebook notebooks/interactive_simulator.ipynb
+
+    ```
+
+
+
+## Usage
+
+* Open notebooks/interactive_simulator.ipynb in Jupyter.
+* Use the interactive sliders to adjust parameters like sodium conductance (gNa), potassium conductance (gK), leak conductance (gL), and external current (I_ext).
+* Visualize the membrane potential and ion channel gating variables in real-time.
+
+## Dependencies
+
+* Python 3.8+
+* Brian2
+* NumPy
+* Matplotlib
+* ipywidgets
+* Jupyter
+
+
+## License
+
+## MIT License
